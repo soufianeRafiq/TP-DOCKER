@@ -461,6 +461,14 @@ docker compose up -d
 
 Toute la stack redémarre en une commande, et le site est de nouveau disponible avec son article.
 
+### 3.7 Capture finale : WordPress fonctionnel
+
+Page d'accueil `http://localhost:3000` après la relance de la stack par Docker Compose :
+
+![WordPress fonctionnel à la fin du TP](screenshots/29-wordpress-final.png)
+
+Le site « TP Docker – Soufiane » répond et affiche toujours « Mon premier article Docker », créé au niveau 1. L'article a survécu à toutes les suppressions de conteneurs des niveaux 1, 2 et 3.
+
 ---
 
 ## Erreurs rencontrées
@@ -517,8 +525,8 @@ WARN volume "db_data" already exists but was not created by Docker Compose. Use 
 ## Reproduire le projet
 
 ```bash
-git clone <url-du-depot>
-cd <dossier-du-depot>
+git clone https://github.com/soufianeRafiq/TP-DOCKER.git
+cd TP-DOCKER
 cp .env.example .env
 ```
 
@@ -563,6 +571,8 @@ Les données restent dans les volumes `db_data` et `wp_data`. Pour les supprimer
 | 3 | `docker compose up` et `down` | Oui | 3.3, 3.6 |
 | 3 | phpMyAdmin sur le port 8081 | Oui | 3.4, 3.5 |
 | 3 | MySQL sans publication de port sur l'hôte | Oui | 3.4 |
+| Rendu | Erreurs rencontrées expliquées | Oui | [Erreurs rencontrées](#erreurs-rencontrées) |
+| Rendu | WordPress fonctionnel en capture finale | Oui | 3.7 |
 
 Ce TP m'a permis de comprendre trois idées :
 
